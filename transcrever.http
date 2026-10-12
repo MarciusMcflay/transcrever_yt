@@ -1,0 +1,7 @@
+### Teste de transcrição de vídeo do YouTube
+POST https://transcrever-yt.onrender.com/transcribe
+Content-Type: application/json
+
+{
+  "url": "https://www.youtube.com/watch?v=vurbClNIVnY"
+}
